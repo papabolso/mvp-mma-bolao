@@ -1,57 +1,39 @@
-# MVP MMA 1 · Bolão Friendly · Edição Netflix 🥊
+# MMA · Bolão Friendly 🥊
 
-Bolão Streamlit + Supabase para o evento **Rousey vs Carano** (MVP MMA 1) na Netflix.
+Bolão de MMA/UFC em **Streamlit + Supabase**, com seleção instantânea por cards de lutadores, 7 temas visuais, importação automática da ESPN (card, fotos, bandeiras, cartel, idade e últimas lutas), apuração ao vivo e geração de imagem do ranking para compartilhamento no WhatsApp.
 
 ## Stack
-- Streamlit (frontend)
-- Supabase (Postgres backend)
-- Tema visual Netflix (preto/vermelho, fontes Bebas Neue + Oswald)
+- **Frontend/App:** Streamlit (`streamlit>=1.65`, arquivo único `app.py`)
+- **Banco de Dados:** Supabase (Postgres — projeto `wwpifdlnbpsxcxdvntge` / *Bolão friendly*)
 
-## Card pré-populado (16/05/2026 · Intuit Dome)
-1. **MAIN:** Ronda Rousey vs Gina Carano
-2. **CO-MAIN:** Nate Diaz vs Mike Perry
-3. Francis Ngannou vs Philipe Lins
-4. Junior dos Santos vs Robelis Despaigne
-5. Adriano Moraes vs Phumi Nkuta
-6. Salahdine Parnasse vs Kenneth Cross
-
-## Setup
+## Setup / Atualização do Banco
 
 ### 1. Supabase
-- Crie projeto em [supabase.com](https://supabase.com)
-- SQL Editor → cole `supabase_schema.sql` → Run
-- Settings → API: copie `URL` e `anon public key`
+No **SQL Editor** do projeto no [Supabase](https://supabase.com), rode o conteúdo de `supabase_schema.sql` (ele cria as tabelas caso não existam ou apenas adiciona as colunas novas `foto_*`, `band_*`, `rec_*`, `hist_*`, `nasc_*`, `tema`, `espn_evento` e `espn_auto` sem apagar dados).
 
-### 2. Secrets do Streamlit
-Crie `.streamlit/secrets.toml`:
-
+### 2. Secrets do Streamlit (`.streamlit/secrets.toml`)
 ```toml
 [supabase]
 url = "https://SEU-PROJETO.supabase.co"
-key = "SUA-ANON-KEY"
+key = "SUA-CHAVE-SUPABASE"
 
 [admin]
 password = "mvpmma2026"
 ```
 
-### 3. Local
+### 3. Executar localmente
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-### 4. Deploy Streamlit Cloud
-- Push pro GitHub
-- share.streamlit.io → New app
-- Cole o conteúdo de `secrets.toml` em Settings → Secrets
-
 ## Regras de Pontuação
 | Item | Pts |
 |---|---|
-| Acerto F1 (Main) | 2 |
-| Acerto F2 (Co-Main) | 1 (ou 2 com flag) |
-| Demais acertos | 1 |
-| FOTN par exato | +2 |
-| POTN acerto | +1 por nome |
+| Luta Principal (`F1`) | 2 |
+| Co-Main (`F2`) | 1 (ou 2 com `f2_especial`) |
+| Demais lutas (`PRINCIPAL` / `PRELIM`) | 1 (ou peso customizado por luta) |
+| Luta da Noite (`FOTN`) — par exato | +2 |
+| Performance da Noite (`POTN`) | +1 |
 
-**Desempate:** Pts → Acertos → Luta 1 → Luta 2 → ... → Nome
+**Desempate:** `Pontos` → `Acertos` → `Luta 1` → `Luta 2` → ... → `Nome` (ordem alfabética).
