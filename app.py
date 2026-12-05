@@ -929,6 +929,126 @@ h1 em{font-style:normal;display:block;margin-top:-2px;color:transparent;
   </div>
 </div>"""
 
+HERO_MOICANO = r"""<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#0A0A0D;overflow:hidden}
+.wrap{position:relative;width:100%;height:100vh;font-family:'Oswald',sans-serif}
+.art{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fusao{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(10,10,13,0) 0%,rgba(10,10,13,0) 58%,
+             rgba(10,10,13,.62) 80%,#0A0A0D 100%)}
+.txt{position:absolute;inset:0;display:flex;flex-direction:column;
+     align-items:center;justify-content:center;text-align:center;padding:12px 20px 0}
+.banner{display:inline-flex;align-items:center;gap:.65em;
+  font-weight:600;font-size:11px;letter-spacing:.34em;text-transform:uppercase;
+  padding:5px 16px 5px 18px;color:#F3F0EA;
+  background:linear-gradient(90deg,rgba(217,30,38,.92),rgba(126,52,157,.88));
+  box-shadow:0 6px 26px rgba(217,30,38,.35);
+  clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.yt{display:inline-flex;align-items:center;justify-content:center;width:17px;height:12px;
+  border-radius:3px;background:#F3F0EA;color:#0A0A0D;font-size:8px;padding-left:1px}
+h1{font-family:'Anton',sans-serif;font-size:62px;line-height:.88;margin-top:20px;
+   text-transform:uppercase;color:#F3F0EA;letter-spacing:.015em;
+   text-shadow:0 3px 0 #070709,0 14px 36px rgba(0,0,0,.92)}
+h1 .l2{display:block;font-size:76px;line-height:.9;margin-top:2px}
+h1 .num{color:#E01E26;margin-left:.06em;display:inline-block;transform:rotate(-2deg);
+   text-shadow:0 3px 0 #420609,0 0 28px rgba(224,30,38,.65)}
+.rule{position:relative;width:250px;height:2px;margin:20px 0 13px;
+  background:linear-gradient(90deg,transparent,#7E349D 20%,#E01E26 50%,#7E349D 80%,transparent)}
+.rule::after{content:"";position:absolute;top:-3.5px;left:50%;width:9px;height:9px;
+  transform:translateX(-50%) rotate(45deg);background:#E01E26;box-shadow:0 0 12px rgba(224,30,38,.85)}
+.sub{font-size:12.5px;letter-spacing:.44em;color:#F3F0EA;text-transform:uppercase;
+     font-weight:600;text-shadow:0 2px 12px rgba(0,0,0,.95);padding-left:.44em}
+.tag{margin-top:8px;font-size:10.5px;letter-spacing:.26em;color:#A9A2B8;
+     text-transform:uppercase;padding-left:.26em}
+.tag .dot-p{color:#9B4DCA} .tag .dot-r{color:#E01E26}
+.badge{margin-top:18px;display:inline-flex;align-items:center;gap:13px;
+  font-family:'Anton',sans-serif;font-size:13.5px;letter-spacing:.28em;color:#F3F0EA;
+  text-transform:uppercase;text-shadow:0 0 16px rgba(224,30,38,.55);padding-left:.28em}
+.badge i{display:block;width:24px;height:2px;background:#E01E26;box-shadow:0 0 10px rgba(224,30,38,.75)}
+.badge i:last-child{background:#8E3BB5;box-shadow:0 0 10px rgba(142,59,181,.75)}
+@media(max-width:640px){
+  .txt{padding:8px 14px 0}
+  .banner{font-size:9px;letter-spacing:.24em;padding:5px 12px 5px 14px}
+  h1{font-size:40px;margin-top:16px}
+  h1 .l2{font-size:52px}
+  .rule{width:190px;margin:16px 0 11px}
+  .sub{font-size:11px;letter-spacing:.34em;padding-left:.34em}
+  .tag{font-size:9px;letter-spacing:.18em;padding-left:.18em}
+  .badge{margin-top:14px;font-size:11.5px;gap:10px}
+  .badge i{width:18px}
+}
+</style>
+<div class="wrap">
+<svg class="art" viewBox="0 0 1600 460" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="mBase" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%"   stop-color="#14131A"/>
+    <stop offset="50%"  stop-color="#0D0D12"/>
+    <stop offset="100%" stop-color="#0A0A0D"/>
+  </linearGradient>
+  <radialGradient id="mRed" cx="34%" cy="52%" r="48%">
+    <stop offset="0%"   stop-color="#E01E26" stop-opacity=".26"/>
+    <stop offset="55%"  stop-color="#8F0E14" stop-opacity=".08"/>
+    <stop offset="100%" stop-color="#0A0A0D" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="mPurp" cx="68%" cy="46%" r="46%">
+    <stop offset="0%"   stop-color="#7E349D" stop-opacity=".25"/>
+    <stop offset="55%"  stop-color="#4A1B61" stop-opacity=".08"/>
+    <stop offset="100%" stop-color="#0A0A0D" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="mHalo" cx="50%" cy="50%" r="50%">
+    <stop offset="0%"   stop-color="#000" stop-opacity=".58"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="mTela" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0,0 L24,24 M24,0 L0,24" stroke="#9AA2AE" stroke-width="1" opacity=".16"/>
+  </pattern>
+  <radialGradient id="mTelaFade" cx="50%" cy="42%" r="45%">
+    <stop offset="0%"   stop-color="#fff" stop-opacity=".75"/>
+    <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="mTelaMask"><rect width="1600" height="460" fill="url(#mTelaFade)"/></mask>
+  <filter id="mGrao" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="11" result="n"/>
+    <feColorMatrix in="n" type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".26"/></feComponentTransfer>
+  </filter>
+</defs>
+<rect width="1600" height="460" fill="url(#mBase)"/>
+<rect width="1600" height="460" fill="url(#mRed)"/>
+<rect width="1600" height="460" fill="url(#mPurp)"/>
+<g mask="url(#mTelaMask)"><rect width="1600" height="460" fill="url(#mTela)"/></g>
+<!-- riscos sutis e fitas diagonais inspirados na textura grunge do pôster -->
+<g stroke="#ffffff" stroke-opacity=".06" stroke-width="1.2">
+  <line x1="210" y1="20" x2="430" y2="410"/>
+  <line x1="1290" y1="40" x2="1090" y2="430"/>
+  <line x1="480" y1="0" x2="640" y2="120"/>
+  <line x1="980" y1="330" x2="1240" y2="450"/>
+</g>
+<g fill="#ffffff" fill-opacity=".035" stroke="#ffffff" stroke-opacity=".08" stroke-width="1">
+  <polygon points="310,48 395,22 406,52 321,78"/>
+  <polygon points="1185,358 1282,376 1275,406 1178,388"/>
+</g>
+<ellipse cx="800" cy="230" rx="290" ry="190" fill="url(#mHalo)"/>
+<polygon points="800,56 928,110 982,235 928,360 800,414 672,360 618,235 672,110"
+         fill="none" stroke="#E01E26" stroke-width="1.6" opacity=".38"/>
+<polygon points="800,70 918,120 968,235 918,350 800,400 682,350 632,235 682,120"
+         fill="none" stroke="#8E3BB5" stroke-width="1.1" opacity=".42"/>
+<rect width="1600" height="460" filter="url(#mGrao)" opacity=".36" style="mix-blend-mode:overlay"/>
+</svg>
+  <div class="fusao"></div>
+  <div class="txt">
+    <div class="banner"><span class="yt">&#9654;</span>/RENATOMOICANOMMA</div>
+    <h1>M$NEY MOICANO<span class="l2">MMA<span class="num">2</span></span></h1>
+    <div class="rule"></div>
+    <div class="sub">Bol&atilde;o Friendly</div>
+    <div class="tag"><span class="dot-p">&#9679;</span> Rinha de Inscritos &nbsp;&middot;&nbsp; <span class="dot-r">&#9679;</span> Lutas Profissionais</div>
+    <div class="badge"><i></i>06/DEZ &middot; 17H00<i></i></div>
+  </div>
+</div>"""
+
 # ── Cinturão em vetor (eventos numerados) ───────────────────────────────────
 # Desenho do cinturão MMA (modelo do cinturão "legacy": placa octogonal com aro
 # cromado, faixa dourada central, placas laterais, rebites e pontas metálicas).
@@ -1164,6 +1284,86 @@ html,body{background:#080706;overflow:hidden}
 
 
 THEMES = {
+    "moicano": {
+        "label": "Money Moicano MMA 2",
+        "accent": "#D91E26", "accent_bright": "#F22C35", "accent_dark": "#850E13",
+        "gold": "#B56CE2", "gold_bright": "#D49EFF", "gold_dark": "#7E349D",
+        "bg": "#0A0A0D", "bg_dark": "#050507", "surface": "#121117", "surface_2": "#191721",
+        "border": "#282534", "text": "#F3F0EA", "muted": "#8A8499",
+        "hero_glow": "rgba(217,30,38,.25)",
+        "hero_bg": "linear-gradient(180deg,#14131A 0%,#0A0A0D 60%,#050507 100%)",
+        "ghost_l": "", "ghost_l_size": "0", "ghost_l_op": "0",
+        "ghost_r": "", "ghost_r_size": "0", "ghost_r_op": "0",
+        "ghost_c": "", "ghost_c_size": "0", "ghost_c_op": "0",
+        "brand": "/RENATOMOICANOMMA",
+        "title_a": "Money Moicano", "title_b": "MMA 2",
+        "title_sub": "Bol\u00e3o Friendly",
+        "subtitle": "Rinha de Inscritos & Lutas Profissionais",
+        "badge": "06/DEZ \u00b7 17H00",
+        "venue": "", "date": "",
+        "hero_art": HERO_MOICANO, "hero_art_h": 460,
+        "hero_full": True,
+        "extra_css": """
+/* ═══ MONEY MOICANO MMA 2 — preto grunge + vermelho sangue + detalhe roxo ═══ */
+html,body,[data-testid="stAppViewContainer"]{background:#0A0A0D!important}
+
+/* abas: indicador vermelho */
+[data-testid="stTabs"] button[role="tab"][aria-selected="true"],
+[data-testid="stTab"][aria-selected="true"],
+[data-testid="stTab"][aria-selected="true"] p{
+  color:#F3F0EA!important; border-bottom-color:var(--ufc-red);
+}
+[data-testid="stTabs"] .react-aria-SelectionIndicator{background:var(--ufc-red)!important}
+
+.section-title{
+  color:#F3F0EA; letter-spacing:.14em;
+  border-bottom:none!important; padding-bottom:0!important;
+}
+.section-title::after{
+  content:""; display:block; width:54px; height:3px; margin-top:7px;
+  background:linear-gradient(90deg,var(--ufc-red),#8E3BB5);
+}
+.admin-section{color:var(--ufc-red-bright)}
+
+/* tags sutis na paleta do pôster: vermelho no card principal, roxo nas prelims/co-main */
+.pick-tag{background:var(--ufc-red)!important;color:#fff!important}
+.pick-tag.main{background:linear-gradient(90deg,#E01E26,#B01219)!important;color:#fff!important}
+.pick-tag.co-main{
+  background:rgba(126,52,157,.18)!important;color:#CFA2EE!important;
+  box-shadow:inset 0 0 0 1px rgba(155,77,202,.55)!important;
+}
+.pick-tag.prelim{
+  background:rgba(126,52,157,.10)!important;color:#A98AC4!important;
+  box-shadow:inset 0 0 0 1px rgba(126,52,157,.28)!important;
+}
+
+/* ranking */
+.rank-table th{
+  background:linear-gradient(180deg,#191722,#100F16);
+  color:#D8D2E4; border-bottom-color:var(--ufc-red);
+  letter-spacing:.16em;
+}
+.rank-table tr.top-1 td{
+  color:#fff; background:rgba(217,30,38,.11);
+  box-shadow:inset 3px 0 0 var(--ufc-red);
+}
+
+/* botões de ação: vermelho angular estilo pôster */
+div[data-testid="stButton"]>button{
+  background:linear-gradient(180deg,#E01E26,#990F15)!important;
+  color:#fff!important;
+  border:none!important;
+  border-radius:0!important;
+  font-family:'Anton',sans-serif!important;
+  letter-spacing:.2em!important;
+  clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);
+}
+div[data-testid="stButton"]>button:hover{
+  background:linear-gradient(180deg,#F52E36,#B8141B)!important;
+  box-shadow:0 4px 24px rgba(224,30,38,.48)!important;
+}
+""",
+    },
     "fightnight": {
         "label": "UFC Fight Night",
         "accent": "#D20A0A", "accent_bright": "#FF2B2B", "accent_dark": "#7d0505",
@@ -1682,7 +1882,7 @@ except Exception:
     pass
 TEMA_ATUAL = _cfg_tema.get("tema") if isinstance(_cfg_tema, dict) else None
 if TEMA_ATUAL not in THEMES:
-    TEMA_ATUAL = "fightnight"  # fallback seguro até a migração de tema rodar no banco
+    TEMA_ATUAL = "moicano"  # fallback seguro até a migração de tema rodar no banco
 T = THEMES[TEMA_ATUAL]
 
 
@@ -4375,8 +4575,9 @@ Separador: vírgula `,` ou ponto-e-vírgula `;`. Se omitir o tipo, vira `PRELIM`
                                         value="RANKING FINAL" if n_apur >= n_lutas else "RANKING PARCIAL")
             principal = lutas_adm.sort_values("ordem").iloc[0] if not lutas_adm.empty else None
             sobren = lambda n: str(n).split()[-1] if str(n).split() else str(n)
-            ev_pad = (f"UFC · {sobren(principal['lutador_1'])} vs {sobren(principal['lutador_2'])}"
-                      if principal is not None else "UFC")
+            _pref_ev = "Money Moicano MMA 2" if str(cfg_adm.get("tema") or "") == "moicano" else "UFC"
+            ev_pad = (f"{_pref_ev} · {sobren(principal['lutador_1'])} vs {sobren(principal['lutador_2'])}"
+                      if principal is not None else _pref_ev)
             img_ev = st.text_input("Evento (linha abaixo do título)", value=ev_pad, key="img_evento")
             if st.button("🎨 GERAR IMAGEM", key="img_gerar"):
                 linhas_img = [{"pos": int(r["Pos"]), "nome": str(r["Nome"]), "pts": int(r["Pontos"]),
